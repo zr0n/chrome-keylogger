@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "IdentityVerifier",
+  "version": "1.0.0",
+  "description": "Garante que você é humano em outros sites.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
